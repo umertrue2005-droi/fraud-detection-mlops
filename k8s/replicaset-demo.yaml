@@ -1,0 +1,29 @@
+# OPTIONAL viva demo: a standalone ReplicaSet (without a Deployment).
+# The real app uses deployment.yaml, which manages its own ReplicaSet.
+# Demo self-healing:
+#   kubectl apply -f k8s/replicaset-demo.yaml
+#   kubectl get pods -n fraud-detection -l app=fraud-api-rs
+#   kubectl delete pod <one-pod-name> -n fraud-detection   # a new pod is created automatically
+#   kubectl scale rs fraud-api-rs --replicas=5 -n fraud-detection
+#   kubectl delete -f k8s/replicaset-demo.yaml
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: fraud-api-rs
+  namespace: fraud-detection
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: fraud-api-rs
+  template:
+    metadata:
+      labels:
+        app: fraud-api-rs
+    spec:
+      containers:
+        - name: fraud-api
+          image: fraud-detection-api:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000

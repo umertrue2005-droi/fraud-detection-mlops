@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+mlruns/
+mlflow.db
+mlartifacts/
+data/*.csv
+.pytest_cache/
+terraform/.terraform/
+terraform/*.tfstate*
+terraform/.terraform.lock.hcl

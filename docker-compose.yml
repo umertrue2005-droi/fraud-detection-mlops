@@ -1,0 +1,28 @@
+# Quick local stack (no Kubernetes): API + Prometheus + Grafana
+#   docker compose up --build
+# API: http://localhost:8000/docs  Prometheus: http://localhost:9090  Grafana: http://localhost:3000 (admin/admin)
+services:
+  api:
+    build: .
+    image: fraud-detection-api:latest
+    ports:
+      - "8000:8000"
+
+  prometheus:
+    image: prom/prometheus:latest
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports:
+      - "9090:9090"
+    depends_on: [api]
+
+  grafana:
+    image: grafana/grafana:latest
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+    volumes:
+      - ./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro
+    ports:
+      - "3000:3000"
+    depends_on: [prometheus]

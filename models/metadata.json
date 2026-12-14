@@ -1,0 +1,21 @@
+{
+  "model_name": "fraud-detection-rf",
+  "mlflow_run_id": "da47b5f923e34ebbb69dd701f4e030cf",
+  "trained_at": "2026-12-14T19:58:36.878288+00:00",
+  "features": [
+    "distance_from_home",
+    "distance_from_last_transaction",
+    "ratio_to_median_purchase_price",
+    "repeat_retailer",
+    "used_chip",
+    "used_pin_number",
+    "online_order"
+  ],
+  "metrics": {
+    "accuracy": 0.9515,
+    "precision": 0.6681,
+    "recall": 0.8793,
+    "f1": 0.7593,
+    "roc_auc": 0.9769
+  }
+}

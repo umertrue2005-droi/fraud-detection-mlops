@@ -1,0 +1,9 @@
+{
+  "distance_from_home": 120.5,
+  "distance_from_last_transaction": 35.2,
+  "ratio_to_median_purchase_price": 6.8,
+  "repeat_retailer": 0,
+  "used_chip": 0,
+  "used_pin_number": 0,
+  "online_order": 1
+}

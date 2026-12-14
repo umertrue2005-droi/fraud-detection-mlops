@@ -1,0 +1,7 @@
+# Minimal runtime dependencies for the API container
+fastapi==0.168.1
+uvicorn[standard]==0.57.0
+scikit-learn==1.10.0
+pandas==3.1.2
+joblib
+prometheus-client==0.26.0

@@ -1,0 +1,14 @@
+.git
+.venv
+venv
+__pycache__
+*.pyc
+mlruns
+mlflow.db
+data
+tests
+terraform
+k8s
+monitoring
+scripts
+*.md

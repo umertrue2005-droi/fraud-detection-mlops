@@ -1,0 +1,9 @@
+# Used by docker-compose. (On Kubernetes, Prometheus finds pods via annotations.)
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: fraud-api
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["api:8000"]

@@ -1,0 +1,5 @@
+# Terraform normally creates this. Apply it manually only if you skip Terraform.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: fraud-detection
