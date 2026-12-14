@@ -78,7 +78,7 @@ resource "helm_release" "prometheus" {
     "prometheus-node-exporter" = { enabled = false }
     "prometheus-pushgateway"   = { enabled = false }
     server = {
-      global           = { scrape_interval = "5s" }
+      global           = { scrape_interval = "5s", scrape_timeout = "4s" }
       persistentVolume = { enabled = false }
       service          = { type = "NodePort", nodePort = 30090 }
     }
