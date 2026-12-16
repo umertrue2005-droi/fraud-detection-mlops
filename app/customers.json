@@ -1,0 +1,527 @@
+[
+  {
+    "name": "Ali Khan",
+    "card_number": "**** **** **** 7499",
+    "city": "Lahore",
+    "transactions": [
+      {
+        "distance_from_home": 23.7,
+        "distance_from_last_transaction": 1.2,
+        "ratio_to_median_purchase_price": 0.35,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 1,
+        "online_order": 0,
+        "transaction_id": "TX1001"
+      },
+      {
+        "distance_from_home": 22.8,
+        "distance_from_last_transaction": 0.7,
+        "ratio_to_median_purchase_price": 0.39,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 0,
+        "online_order": 0,
+        "transaction_id": "TX1002"
+      },
+      {
+        "distance_from_home": 3.2,
+        "distance_from_last_transaction": 1.3,
+        "ratio_to_median_purchase_price": 1.21,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 0,
+        "transaction_id": "TX1003"
+      }
+    ]
+  },
+  {
+    "name": "Ahmed Raza",
+    "card_number": "**** **** **** 9974",
+    "city": "Lahore",
+    "transactions": [
+      {
+        "distance_from_home": 2.1,
+        "distance_from_last_transaction": 2.6,
+        "ratio_to_median_purchase_price": 0.62,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1011"
+      },
+      {
+        "distance_from_home": 14.4,
+        "distance_from_last_transaction": 2.1,
+        "ratio_to_median_purchase_price": 0.41,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 1,
+        "online_order": 0,
+        "transaction_id": "TX1012"
+      }
+    ]
+  },
+  {
+    "name": "Fatima Noor",
+    "card_number": "**** **** **** 9604",
+    "city": "Faisalabad",
+    "transactions": [
+      {
+        "distance_from_home": 15.9,
+        "distance_from_last_transaction": 1.5,
+        "ratio_to_median_purchase_price": 0.88,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 1,
+        "online_order": 1,
+        "transaction_id": "TX1021"
+      },
+      {
+        "distance_from_home": 9.7,
+        "distance_from_last_transaction": 0.8,
+        "ratio_to_median_purchase_price": 0.5,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1022"
+      }
+    ]
+  },
+  {
+    "name": "Ayesha Malik",
+    "card_number": "**** **** **** 5422",
+    "city": "Faisalabad",
+    "transactions": [
+      {
+        "distance_from_home": 18.5,
+        "distance_from_last_transaction": 0.9,
+        "ratio_to_median_purchase_price": 1.38,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 1,
+        "online_order": 0,
+        "transaction_id": "TX1031"
+      },
+      {
+        "distance_from_home": 19.2,
+        "distance_from_last_transaction": 0.5,
+        "ratio_to_median_purchase_price": 0.84,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1032"
+      },
+      {
+        "distance_from_home": 9.2,
+        "distance_from_last_transaction": 1.1,
+        "ratio_to_median_purchase_price": 0.85,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 0,
+        "online_order": 0,
+        "transaction_id": "TX1033"
+      }
+    ]
+  },
+  {
+    "name": "Bilal Hussain",
+    "card_number": "**** **** **** 9088",
+    "city": "Lahore",
+    "transactions": [
+      {
+        "distance_from_home": 2.5,
+        "distance_from_last_transaction": 2.1,
+        "ratio_to_median_purchase_price": 1.01,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 1,
+        "online_order": 1,
+        "transaction_id": "TX1041"
+      },
+      {
+        "distance_from_home": 22.3,
+        "distance_from_last_transaction": 1.1,
+        "ratio_to_median_purchase_price": 1.33,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 0,
+        "online_order": 0,
+        "transaction_id": "TX1042"
+      }
+    ]
+  },
+  {
+    "name": "Hamza Sheikh",
+    "card_number": "**** **** **** 4822",
+    "city": "Lahore",
+    "transactions": [
+      {
+        "distance_from_home": 19.4,
+        "distance_from_last_transaction": 0.5,
+        "ratio_to_median_purchase_price": 0.57,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 1,
+        "online_order": 0,
+        "transaction_id": "TX1051"
+      },
+      {
+        "distance_from_home": 5.0,
+        "distance_from_last_transaction": 1.3,
+        "ratio_to_median_purchase_price": 0.61,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 1,
+        "online_order": 1,
+        "transaction_id": "TX1052"
+      },
+      {
+        "distance_from_home": 396.2,
+        "distance_from_last_transaction": 111.9,
+        "ratio_to_median_purchase_price": 7.66,
+        "repeat_retailer": 0,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1053"
+      },
+      {
+        "distance_from_home": 184.6,
+        "distance_from_last_transaction": 40.0,
+        "ratio_to_median_purchase_price": 6.06,
+        "repeat_retailer": 0,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1054"
+      }
+    ]
+  },
+  {
+    "name": "Zainab Ali",
+    "card_number": "**** **** **** 2103",
+    "city": "Karachi",
+    "transactions": [
+      {
+        "distance_from_home": 20.9,
+        "distance_from_last_transaction": 0.6,
+        "ratio_to_median_purchase_price": 0.61,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 1,
+        "online_order": 1,
+        "transaction_id": "TX1061"
+      },
+      {
+        "distance_from_home": 15.6,
+        "distance_from_last_transaction": 1.0,
+        "ratio_to_median_purchase_price": 0.44,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 1,
+        "online_order": 1,
+        "transaction_id": "TX1062"
+      },
+      {
+        "distance_from_home": 10.6,
+        "distance_from_last_transaction": 1.2,
+        "ratio_to_median_purchase_price": 0.83,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 0,
+        "online_order": 0,
+        "transaction_id": "TX1063"
+      }
+    ]
+  },
+  {
+    "name": "Usman Tariq",
+    "card_number": "**** **** **** 5337",
+    "city": "Faisalabad",
+    "transactions": [
+      {
+        "distance_from_home": 4.9,
+        "distance_from_last_transaction": 1.1,
+        "ratio_to_median_purchase_price": 0.36,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 0,
+        "transaction_id": "TX1071"
+      },
+      {
+        "distance_from_home": 23.8,
+        "distance_from_last_transaction": 1.9,
+        "ratio_to_median_purchase_price": 0.38,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 1,
+        "online_order": 0,
+        "transaction_id": "TX1072"
+      },
+      {
+        "distance_from_home": 16.2,
+        "distance_from_last_transaction": 2.9,
+        "ratio_to_median_purchase_price": 0.96,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 0,
+        "online_order": 0,
+        "transaction_id": "TX1073"
+      },
+      {
+        "distance_from_home": 398.1,
+        "distance_from_last_transaction": 85.9,
+        "ratio_to_median_purchase_price": 8.39,
+        "repeat_retailer": 0,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1074"
+      },
+      {
+        "distance_from_home": 144.0,
+        "distance_from_last_transaction": 42.3,
+        "ratio_to_median_purchase_price": 7.4,
+        "repeat_retailer": 0,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1075"
+      }
+    ]
+  },
+  {
+    "name": "Sana Iqbal",
+    "card_number": "**** **** **** 3736",
+    "city": "Islamabad",
+    "transactions": [
+      {
+        "distance_from_home": 13.4,
+        "distance_from_last_transaction": 0.7,
+        "ratio_to_median_purchase_price": 1.35,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 0,
+        "online_order": 0,
+        "transaction_id": "TX1081"
+      },
+      {
+        "distance_from_home": 19.2,
+        "distance_from_last_transaction": 1.0,
+        "ratio_to_median_purchase_price": 1.01,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 1,
+        "online_order": 1,
+        "transaction_id": "TX1082"
+      }
+    ]
+  },
+  {
+    "name": "Hassan Javed",
+    "card_number": "**** **** **** 1457",
+    "city": "Islamabad",
+    "transactions": [
+      {
+        "distance_from_home": 13.8,
+        "distance_from_last_transaction": 2.4,
+        "ratio_to_median_purchase_price": 0.66,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 0,
+        "transaction_id": "TX1091"
+      },
+      {
+        "distance_from_home": 20.6,
+        "distance_from_last_transaction": 2.2,
+        "ratio_to_median_purchase_price": 0.55,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 1,
+        "online_order": 0,
+        "transaction_id": "TX1092"
+      }
+    ]
+  },
+  {
+    "name": "Maryam Aslam",
+    "card_number": "**** **** **** 2964",
+    "city": "Faisalabad",
+    "transactions": [
+      {
+        "distance_from_home": 7.2,
+        "distance_from_last_transaction": 2.1,
+        "ratio_to_median_purchase_price": 1.35,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 1,
+        "online_order": 1,
+        "transaction_id": "TX1101"
+      },
+      {
+        "distance_from_home": 2.9,
+        "distance_from_last_transaction": 0.4,
+        "ratio_to_median_purchase_price": 0.82,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1102"
+      },
+      {
+        "distance_from_home": 16.0,
+        "distance_from_last_transaction": 2.7,
+        "ratio_to_median_purchase_price": 1.22,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 1,
+        "online_order": 0,
+        "transaction_id": "TX1103"
+      }
+    ]
+  },
+  {
+    "name": "Omar Farooq",
+    "card_number": "**** **** **** 1451",
+    "city": "Karachi",
+    "transactions": [
+      {
+        "distance_from_home": 12.5,
+        "distance_from_last_transaction": 0.6,
+        "ratio_to_median_purchase_price": 1.17,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1111"
+      },
+      {
+        "distance_from_home": 12.1,
+        "distance_from_last_transaction": 2.3,
+        "ratio_to_median_purchase_price": 0.39,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 0,
+        "transaction_id": "TX1112"
+      }
+    ]
+  },
+  {
+    "name": "Hira Shah",
+    "card_number": "**** **** **** 5799",
+    "city": "Multan",
+    "transactions": [
+      {
+        "distance_from_home": 20.4,
+        "distance_from_last_transaction": 0.5,
+        "ratio_to_median_purchase_price": 1.21,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 1,
+        "online_order": 0,
+        "transaction_id": "TX1121"
+      },
+      {
+        "distance_from_home": 14.2,
+        "distance_from_last_transaction": 0.5,
+        "ratio_to_median_purchase_price": 0.32,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1122"
+      },
+      {
+        "distance_from_home": 24.7,
+        "distance_from_last_transaction": 0.7,
+        "ratio_to_median_purchase_price": 1.26,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 1,
+        "online_order": 0,
+        "transaction_id": "TX1123"
+      }
+    ]
+  },
+  {
+    "name": "Imran Qureshi",
+    "card_number": "**** **** **** 3454",
+    "city": "Karachi",
+    "transactions": [
+      {
+        "distance_from_home": 19.3,
+        "distance_from_last_transaction": 1.0,
+        "ratio_to_median_purchase_price": 0.9,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1131"
+      },
+      {
+        "distance_from_home": 22.5,
+        "distance_from_last_transaction": 2.0,
+        "ratio_to_median_purchase_price": 1.2,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 0,
+        "online_order": 0,
+        "transaction_id": "TX1132"
+      },
+      {
+        "distance_from_home": 364.4,
+        "distance_from_last_transaction": 123.2,
+        "ratio_to_median_purchase_price": 9.26,
+        "repeat_retailer": 0,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1133"
+      }
+    ]
+  },
+  {
+    "name": "Nida Akhtar",
+    "card_number": "**** **** **** 9282",
+    "city": "Multan",
+    "transactions": [
+      {
+        "distance_from_home": 12.4,
+        "distance_from_last_transaction": 2.2,
+        "ratio_to_median_purchase_price": 0.91,
+        "repeat_retailer": 1,
+        "used_chip": 1,
+        "used_pin_number": 1,
+        "online_order": 0,
+        "transaction_id": "TX1141"
+      },
+      {
+        "distance_from_home": 22.2,
+        "distance_from_last_transaction": 0.3,
+        "ratio_to_median_purchase_price": 0.51,
+        "repeat_retailer": 1,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1142"
+      },
+      {
+        "distance_from_home": 332.8,
+        "distance_from_last_transaction": 139.5,
+        "ratio_to_median_purchase_price": 8.1,
+        "repeat_retailer": 0,
+        "used_chip": 0,
+        "used_pin_number": 0,
+        "online_order": 1,
+        "transaction_id": "TX1143"
+      }
+    ]
+  }
+]

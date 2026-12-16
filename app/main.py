@@ -14,6 +14,7 @@ from pydantic import BaseModel, Field
 
 MODEL_PATH = Path(os.getenv("MODEL_PATH", "models/model.joblib"))
 META_PATH = MODEL_PATH.with_name("metadata.json")
+CUSTOMERS_PATH = Path(__file__).with_name("customers.json")
 THRESHOLD = float(os.getenv("FRAUD_THRESHOLD", "0.5"))
 POD_NAME = os.getenv("HOSTNAME", socket.gethostname())
 
@@ -46,6 +47,7 @@ async def lifespan(_: FastAPI):
         raise RuntimeError(f"Model not found at {MODEL_PATH}. Run: python -m src.train")
     state["model"] = joblib.load(MODEL_PATH)
     state["meta"] = json.loads(META_PATH.read_text()) if META_PATH.exists() else {}
+    state["customers"] = json.loads(CUSTOMERS_PATH.read_text()) if CUSTOMERS_PATH.exists() else []
     MODEL_LOADED.set(1)
     yield
     MODEL_LOADED.set(0)
@@ -155,6 +157,38 @@ def predict(tx: Transaction):
 @app.post("/predict/batch", response_model=list[Prediction])
 def predict_batch(req: BatchRequest):
     return _predict(req.transactions)
+
+
+# ---------- Customer lookup (search by name) ----------
+@app.get("/customers")
+def list_customers():
+    """All customer names available for lookup."""
+    return [c["name"] for c in state.get("customers", [])]
+
+
+@app.get("/customer/{name}")
+def check_customer(name: str):
+    """Type a customer's name: every transaction is checked by the model."""
+    q = name.strip().lower()
+    matches = [c for c in state.get("customers", []) if q in c["name"].lower()]
+    if not matches:
+        raise HTTPException(404, f"No customer found matching '{name}'. See /customers for names.")
+    c = matches[0]
+    txs = [Transaction(**{k: t[k] for k in FEATURES}) for t in c["transactions"]]
+    preds = _predict(txs)
+    results = [{"transaction_id": t["transaction_id"], **{k: t[k] for k in FEATURES},
+                "prediction": p.prediction, "fraud_probability": p.fraud_probability}
+               for t, p in zip(c["transactions"], preds)]
+    n_fraud = sum(p.is_fraud for p in preds)
+    return {
+        "name": c["name"],
+        "card_number": c["card_number"],
+        "city": c["city"],
+        "verdict": "FRAUD ALERT" if n_fraud else "Safe",
+        "fraudulent_transactions": n_fraud,
+        "total_transactions": len(preds),
+        "transactions": results,
+    }
 
 
 @app.get("/metrics")

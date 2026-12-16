@@ -64,3 +64,19 @@ def test_metrics_exposed(client):
     r = client.get("/metrics")
     assert r.status_code == 200
     assert "fraud_predictions_total" in r.text
+
+
+def test_customer_lookup_fraud(client):
+    r = client.get("/customer/Hamza Sheikh")
+    assert r.status_code == 200
+    assert r.json()["verdict"] == "FRAUD ALERT"
+
+
+def test_customer_lookup_safe(client):
+    r = client.get("/customer/ali khan")
+    assert r.status_code == 200
+    assert r.json()["verdict"] == "Safe"
+
+
+def test_customer_not_found(client):
+    assert client.get("/customer/Nobody").status_code == 404
